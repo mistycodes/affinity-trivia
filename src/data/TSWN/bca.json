@@ -1,0 +1,1207 @@
+{
+  "id": "bca",
+  "title": "Breast Cancer Awareness",
+  "description": "Awareness, screening, and support.",
+  "questions": [
+    {
+      "id": "bca-001",
+      "prompt": "What month is recognized as Breast Cancer Awareness Month worldwide?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "October",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "May"
+        },
+        {
+          "id": "c",
+          "text": "December"
+        },
+        {
+          "id": "d",
+          "text": "March"
+        }
+      ],
+      "explanation": "Breast Cancer Awareness Month is observed every October."
+    },
+    {
+      "id": "bca-002",
+      "prompt": "Which color ribbon is the international symbol for breast cancer awareness?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Pink",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Red"
+        },
+        {
+          "id": "c",
+          "text": "Yellow"
+        },
+        {
+          "id": "d",
+          "text": "Purple"
+        }
+      ],
+      "explanation": "The pink ribbon is the universal symbol of breast cancer awareness."
+    },
+    {
+      "id": "bca-003",
+      "prompt": "Which U.S. President first proclaimed October as National Breast Cancer Awareness Month?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Bill Clinton",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Ronald Reagan"
+        },
+        {
+          "id": "c",
+          "text": "George H.W. Bush"
+        },
+        {
+          "id": "d",
+          "text": "Barack Obama"
+        }
+      ],
+      "explanation": "President Bill Clinton proclaimed it in 1993."
+    },
+    {
+      "id": "bca-004",
+      "prompt": "Which organization introduced the pink ribbon as a symbol of breast cancer awareness?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Susan G. Komen Foundation",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "American Cancer Society"
+        },
+        {
+          "id": "c",
+          "text": "WHO"
+        },
+        {
+          "id": "d",
+          "text": "Red Cross"
+        }
+      ],
+      "explanation": "The Susan G. Komen Foundation popularized the pink ribbon."
+    },
+    {
+      "id": "bca-005",
+      "prompt": "What is a common activity to raise awareness during Breast Cancer Awareness Month?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Charity walks/runs",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Video game tournaments"
+        },
+        {
+          "id": "c",
+          "text": "Car races"
+        },
+        {
+          "id": "d",
+          "text": "Cooking shows"
+        }
+      ],
+      "explanation": "Charity walks and runs are popular awareness activities."
+    },
+    {
+      "id": "bca-006",
+      "prompt": "What is the name of the annual U.S. campaign to encourage mammography?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "National Mammography Day",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Pink Friday"
+        },
+        {
+          "id": "c",
+          "text": "Scan Saturday"
+        },
+        {
+          "id": "d",
+          "text": "Awareness Tuesday"
+        }
+      ],
+      "explanation": "National Mammography Day is observed on the third Friday in October."
+    },
+    {
+      "id": "bca-007",
+      "prompt": "Which country holds a famous 'Pink Ribbon Day' each year?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Australia",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Canada"
+        },
+        {
+          "id": "c",
+          "text": "France"
+        },
+        {
+          "id": "d",
+          "text": "Mexico"
+        }
+      ],
+      "explanation": "Australia’s Pink Ribbon Day is a major awareness campaign."
+    },
+    {
+      "id": "bca-008",
+      "prompt": "Which NFL initiative raises awareness for breast cancer?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Crucial Catch",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Play Pink"
+        },
+        {
+          "id": "c",
+          "text": "Pink Tackle"
+        },
+        {
+          "id": "d",
+          "text": "Catch Cancer"
+        }
+      ],
+      "explanation": "The NFL's Crucial Catch highlights cancer awareness, including breast cancer."
+    },
+    {
+      "id": "bca-009",
+      "prompt": "Which company partnered with Estee Lauder to create the pink ribbon campaign?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Self Magazine",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Time Magazine"
+        },
+        {
+          "id": "c",
+          "text": "Cosmopolitan"
+        },
+        {
+          "id": "d",
+          "text": "Vogue"
+        }
+      ],
+      "explanation": "Self Magazine worked with Estee Lauder to launch the pink ribbon campaign."
+    },
+    {
+      "id": "bca-010",
+      "prompt": "What is the slogan often associated with breast cancer awareness?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Early detection saves lives",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Fight the flu"
+        },
+        {
+          "id": "c",
+          "text": "Stay safe, stay strong"
+        },
+        {
+          "id": "d",
+          "text": "Hope for tomorrow"
+        }
+      ],
+      "explanation": "Early detection is emphasized as lifesaving."
+    },
+    {
+      "id": "bca-011",
+      "prompt": "Which factor increases the risk of breast cancer?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Older age",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Low blood pressure"
+        },
+        {
+          "id": "c",
+          "text": "Blue eyes"
+        },
+        {
+          "id": "d",
+          "text": "Listening to music"
+        }
+      ],
+      "explanation": "Risk increases as a person gets older."
+    },
+    {
+      "id": "bca-012",
+      "prompt": "Which gene mutation is strongly linked to breast cancer?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "BRCA1/BRCA2",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "TP53"
+        },
+        {
+          "id": "c",
+          "text": "MYC"
+        },
+        {
+          "id": "d",
+          "text": "KRAS"
+        }
+      ],
+      "explanation": "Mutations in BRCA1/2 significantly raise risk."
+    },
+    {
+      "id": "bca-013",
+      "prompt": "Which of these is a known lifestyle-related risk factor?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Excessive alcohol use",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Daily meditation"
+        },
+        {
+          "id": "c",
+          "text": "Low-salt diet"
+        },
+        {
+          "id": "d",
+          "text": "Drinking water"
+        }
+      ],
+      "explanation": "Alcohol consumption increases breast cancer risk."
+    },
+    {
+      "id": "bca-014",
+      "prompt": "Which of these is a protective factor against breast cancer?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Regular physical activity",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Smoking"
+        },
+        {
+          "id": "c",
+          "text": "High sugar intake"
+        },
+        {
+          "id": "d",
+          "text": "Sleep deprivation"
+        }
+      ],
+      "explanation": "Regular exercise lowers risk."
+    },
+    {
+      "id": "bca-015",
+      "prompt": "Which gender can develop breast cancer?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Both men and women",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Only women"
+        },
+        {
+          "id": "c",
+          "text": "Only men"
+        },
+        {
+          "id": "d",
+          "text": "Neither"
+        }
+      ],
+      "explanation": "Breast cancer can occur in both men and women."
+    },
+    {
+      "id": "bca-016",
+      "prompt": "What is a common myth about breast cancer?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Only women over 50 can get it",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "It can occur at any adult age"
+        },
+        {
+          "id": "c",
+          "text": "Men can get it too"
+        },
+        {
+          "id": "d",
+          "text": "Younger women are also at risk"
+        }
+      ],
+      "explanation": "Younger people and men can also develop breast cancer."
+    },
+    {
+      "id": "bca-017",
+      "prompt": "Family history of which condition raises breast cancer risk?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Breast cancer",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Asthma"
+        },
+        {
+          "id": "c",
+          "text": "Arthritis"
+        },
+        {
+          "id": "d",
+          "text": "Migraine"
+        }
+      ],
+      "explanation": "Family history of breast cancer raises risk."
+    },
+    {
+      "id": "bca-018",
+      "prompt": "Which body weight status after menopause increases risk?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Obesity",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Being underweight"
+        },
+        {
+          "id": "c",
+          "text": "Average weight"
+        },
+        {
+          "id": "d",
+          "text": "Short stature"
+        }
+      ],
+      "explanation": "Obesity after menopause is a risk factor."
+    },
+    {
+      "id": "bca-019",
+      "prompt": "What does 'dense breast tissue' mean for risk?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "It increases risk and makes screening harder",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "It prevents cancer"
+        },
+        {
+          "id": "c",
+          "text": "It lowers risk"
+        },
+        {
+          "id": "d",
+          "text": "It cures cancer"
+        }
+      ],
+      "explanation": "Dense tissue raises risk and complicates mammograms."
+    },
+    {
+      "id": "bca-020",
+      "prompt": "Which of the following is a reproductive risk factor?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Never having children",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Having children young"
+        },
+        {
+          "id": "c",
+          "text": "Having twins"
+        },
+        {
+          "id": "d",
+          "text": "Early menopause"
+        }
+      ],
+      "explanation": "Not having children or late pregnancy increases risk."
+    },
+    {
+      "id": "bca-021",
+      "prompt": "What is the most common screening tool for breast cancer?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Mammogram",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "CT scan"
+        },
+        {
+          "id": "c",
+          "text": "Blood test"
+        },
+        {
+          "id": "d",
+          "text": "Ultrasound"
+        }
+      ],
+      "explanation": "Mammograms are the gold standard for screening."
+    },
+    {
+      "id": "bca-022",
+      "prompt": "How often should women aged 50–74 typically get a mammogram?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Every 2 years",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Every month"
+        },
+        {
+          "id": "c",
+          "text": "Every 5 years"
+        },
+        {
+          "id": "d",
+          "text": "Never"
+        }
+      ],
+      "explanation": "Guidelines recommend every 2 years for average risk women 50–74."
+    },
+    {
+      "id": "bca-023",
+      "prompt": "What is one early warning sign of breast cancer?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "A lump in the breast",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Frequent headaches"
+        },
+        {
+          "id": "c",
+          "text": "Short nails"
+        },
+        {
+          "id": "d",
+          "text": "Runny nose"
+        }
+      ],
+      "explanation": "A breast lump is a common early symptom."
+    },
+    {
+      "id": "bca-024",
+      "prompt": "Which of the following can be a symptom of breast cancer?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Change in breast shape/size",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Hair loss"
+        },
+        {
+          "id": "c",
+          "text": "Cough"
+        },
+        {
+          "id": "d",
+          "text": "Sore throat"
+        }
+      ],
+      "explanation": "Changes in shape/size are a warning sign."
+    },
+    {
+      "id": "bca-025",
+      "prompt": "What should women do monthly to check for changes?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Self-breast exam",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Blood test"
+        },
+        {
+          "id": "c",
+          "text": "Eye exam"
+        },
+        {
+          "id": "d",
+          "text": "DNA test"
+        }
+      ],
+      "explanation": "Self-exams can help detect changes early."
+    },
+    {
+      "id": "bca-026",
+      "prompt": "What imaging test is sometimes used for younger women with dense breasts?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Ultrasound",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "PET scan"
+        },
+        {
+          "id": "c",
+          "text": "X-ray"
+        },
+        {
+          "id": "d",
+          "text": "CT scan"
+        }
+      ],
+      "explanation": "Ultrasound is often used for younger women with dense tissue."
+    },
+    {
+      "id": "bca-027",
+      "prompt": "What is an MRI used for in breast cancer?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Detailed imaging for high-risk patients",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Routine screenings for all"
+        },
+        {
+          "id": "c",
+          "text": "Measuring blood pressure"
+        },
+        {
+          "id": "d",
+          "text": "Checking bone strength"
+        }
+      ],
+      "explanation": "MRI helps screen high-risk patients."
+    },
+    {
+      "id": "bca-028",
+      "prompt": "Which side effect is common after a mammogram?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Mild discomfort",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Broken bones"
+        },
+        {
+          "id": "c",
+          "text": "Blindness"
+        },
+        {
+          "id": "d",
+          "text": "Severe bleeding"
+        }
+      ],
+      "explanation": "Mild discomfort or pressure is common."
+    },
+    {
+      "id": "bca-029",
+      "prompt": "Which professional usually reads mammogram results?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Radiologist",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Dermatologist"
+        },
+        {
+          "id": "c",
+          "text": "Dentist"
+        },
+        {
+          "id": "d",
+          "text": "Pharmacist"
+        }
+      ],
+      "explanation": "Radiologists interpret mammograms."
+    },
+    {
+      "id": "bca-030",
+      "prompt": "What is the benefit of early detection?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Better survival outcomes",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "No benefit"
+        },
+        {
+          "id": "c",
+          "text": "It prevents cancer entirely"
+        },
+        {
+          "id": "d",
+          "text": "It eliminates need for treatment"
+        }
+      ],
+      "explanation": "Early detection greatly improves survival."
+    },
+    {
+      "id": "bca-031",
+      "prompt": "What type of surgery removes the entire breast?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Mastectomy",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Lumpectomy"
+        },
+        {
+          "id": "c",
+          "text": "Appendectomy"
+        },
+        {
+          "id": "d",
+          "text": "Hysterectomy"
+        }
+      ],
+      "explanation": "Mastectomy removes a breast to treat/prevent cancer."
+    },
+    {
+      "id": "bca-032",
+      "prompt": "Which treatment uses drugs to kill cancer cells?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Chemotherapy",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Radiation therapy"
+        },
+        {
+          "id": "c",
+          "text": "Massage therapy"
+        },
+        {
+          "id": "d",
+          "text": "Homeopathy"
+        }
+      ],
+      "explanation": "Chemotherapy kills fast-growing cancer cells."
+    },
+    {
+      "id": "bca-033",
+      "prompt": "What does radiation therapy use to treat cancer?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "High-energy rays",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Sound waves"
+        },
+        {
+          "id": "c",
+          "text": "Magnetic fields"
+        },
+        {
+          "id": "d",
+          "text": "Massage"
+        }
+      ],
+      "explanation": "Radiation uses high-energy rays to destroy cancer cells."
+    },
+    {
+      "id": "bca-034",
+      "prompt": "Which therapy targets hormones like estrogen?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Hormone therapy",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Oxygen therapy"
+        },
+        {
+          "id": "c",
+          "text": "Sound therapy"
+        },
+        {
+          "id": "d",
+          "text": "Nerve therapy"
+        }
+      ],
+      "explanation": "Hormone therapy blocks hormones that fuel cancer."
+    },
+    {
+      "id": "bca-035",
+      "prompt": "What is immunotherapy designed to do?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Boost the immune system to fight cancer",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Increase appetite"
+        },
+        {
+          "id": "c",
+          "text": "Change eye color"
+        },
+        {
+          "id": "d",
+          "text": "Build muscle mass"
+        }
+      ],
+      "explanation": "It helps the immune system recognize and fight cancer."
+    },
+    {
+      "id": "bca-036",
+      "prompt": "What is a lumpectomy?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Removal of the tumor only",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Removal of both breasts"
+        },
+        {
+          "id": "c",
+          "text": "Removal of the uterus"
+        },
+        {
+          "id": "d",
+          "text": "Removal of the stomach"
+        }
+      ],
+      "explanation": "Lumpectomy removes only the tumor and nearby tissue."
+    },
+    {
+      "id": "bca-037",
+      "prompt": "Which professionals are part of a breast cancer care team?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "All of the above",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Oncologist"
+        },
+        {
+          "id": "c",
+          "text": "Surgeon"
+        },
+        {
+          "id": "d",
+          "text": "Nurse navigator"
+        }
+      ],
+      "explanation": "Care is multidisciplinary, involving many professionals."
+    },
+    {
+      "id": "bca-038",
+      "prompt": "Which newer method helps match patients to specific drugs?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Genetic testing",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Astrology"
+        },
+        {
+          "id": "c",
+          "text": "Blood type analysis"
+        },
+        {
+          "id": "d",
+          "text": "Personality test"
+        }
+      ],
+      "explanation": "Genetic testing can guide personalized treatment."
+    },
+    {
+      "id": "bca-039",
+      "prompt": "Which stage of breast cancer has the best prognosis?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Stage 0 or I",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Stage II"
+        },
+        {
+          "id": "c",
+          "text": "Stage III"
+        },
+        {
+          "id": "d",
+          "text": "Stage IV"
+        }
+      ],
+      "explanation": "Earlier stages have the best outcomes."
+    },
+    {
+      "id": "bca-040",
+      "prompt": "What is palliative care’s focus?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Improving quality of life",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Curing all disease"
+        },
+        {
+          "id": "c",
+          "text": "Making diagnosis"
+        },
+        {
+          "id": "d",
+          "text": "Weight loss"
+        }
+      ],
+      "explanation": "Palliative care helps with comfort and quality of life."
+    },
+    {
+      "id": "bca-041",
+      "prompt": "What term describes someone who has completed breast cancer treatment?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Survivor",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Patient forever"
+        },
+        {
+          "id": "c",
+          "text": "Guest"
+        },
+        {
+          "id": "d",
+          "text": "Candidate"
+        }
+      ],
+      "explanation": "People are often called survivors."
+    },
+    {
+      "id": "bca-042",
+      "prompt": "Which lifestyle habit helps survivors stay healthy?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Regular exercise",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Smoking"
+        },
+        {
+          "id": "c",
+          "text": "Excessive drinking"
+        },
+        {
+          "id": "d",
+          "text": "Skipping sleep"
+        }
+      ],
+      "explanation": "Exercise supports recovery and health."
+    },
+    {
+      "id": "bca-043",
+      "prompt": "What is a common emotional challenge after treatment?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Fear of recurrence",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Joy"
+        },
+        {
+          "id": "c",
+          "text": "Excitement"
+        },
+        {
+          "id": "d",
+          "text": "Indifference"
+        }
+      ],
+      "explanation": "Fear of cancer returning is common."
+    },
+    {
+      "id": "bca-044",
+      "prompt": "Which food pattern supports recovery?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Balanced diet rich in fruits/vegetables",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Only desserts"
+        },
+        {
+          "id": "c",
+          "text": "High processed food"
+        },
+        {
+          "id": "d",
+          "text": "All fried foods"
+        }
+      ],
+      "explanation": "Healthy diets aid recovery."
+    },
+    {
+      "id": "bca-045",
+      "prompt": "Which group often provides support groups for survivors?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "American Cancer Society",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "NASA"
+        },
+        {
+          "id": "c",
+          "text": "FIFA"
+        },
+        {
+          "id": "d",
+          "text": "CIA"
+        }
+      ],
+      "explanation": "ACS provides local and national support groups."
+    },
+    {
+      "id": "bca-046",
+      "prompt": "What color is worn at many awareness walks?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Pink",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Blue"
+        },
+        {
+          "id": "c",
+          "text": "Green"
+        },
+        {
+          "id": "d",
+          "text": "Orange"
+        }
+      ],
+      "explanation": "Pink is widely used for breast cancer awareness events."
+    },
+    {
+      "id": "bca-047",
+      "prompt": "What is the global event held annually in October to promote awareness?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Pink Ribbon Day",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Green Earth Day"
+        },
+        {
+          "id": "c",
+          "text": "Blue Ocean Day"
+        },
+        {
+          "id": "d",
+          "text": "Yellow Sun Day"
+        }
+      ],
+      "explanation": "Pink Ribbon Day raises global awareness."
+    },
+    {
+      "id": "bca-048",
+      "prompt": "What does the term 'remission' mean?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Cancer signs and symptoms have reduced or disappeared",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Cure guaranteed"
+        },
+        {
+          "id": "c",
+          "text": "Immediate relapse"
+        },
+        {
+          "id": "d",
+          "text": "Side effects gone"
+        }
+      ],
+      "explanation": "Remission means cancer is no longer detectable."
+    },
+    {
+      "id": "bca-049",
+      "prompt": "What does 'metastatic breast cancer' mean?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Cancer has spread to other parts of the body",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Cancer is cured"
+        },
+        {
+          "id": "c",
+          "text": "Cancer is small"
+        },
+        {
+          "id": "d",
+          "text": "Cancer disappeared"
+        }
+      ],
+      "explanation": "Metastatic means it spread beyond the breast."
+    },
+    {
+      "id": "bca-050",
+      "prompt": "Which global symbol unites survivors and supporters?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "The pink ribbon",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "The yellow sun"
+        },
+        {
+          "id": "c",
+          "text": "The green leaf"
+        },
+        {
+          "id": "d",
+          "text": "The blue wave"
+        }
+      ],
+      "explanation": "The pink ribbon is the global symbol."
+    }
+  ]
+}

@@ -1,0 +1,967 @@
+{
+  "id": "whm",
+  "title": "Women’s History Month",
+  "description": "Trailblazers, innovators, leaders.",
+  "questions": [
+    {
+      "id": "whm-001",
+      "prompt": "Which artist was known for her self-portraits and depiction of Mexican folk culture?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Frida Kahlo",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Georgia O’Keeffe"
+        },
+        {
+          "id": "c",
+          "text": "Mary Cassatt"
+        },
+        {
+          "id": "d",
+          "text": "Tamara de Lempicka"
+        }
+      ],
+      "explanation": "Correct answer: Frida Kahlo."
+    },
+    {
+      "id": "whm-002",
+      "prompt": "‘Hope is the thing with feathers’ is one of the most well-known poems by which renowned writer?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Emily Dickinson",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Sylvia Plath"
+        },
+        {
+          "id": "c",
+          "text": "Maya Angelou"
+        },
+        {
+          "id": "d",
+          "text": "Elizabeth Barrett Browning"
+        }
+      ],
+      "explanation": "Correct answer: Emily Dickinson."
+    },
+    {
+      "id": "whm-003",
+      "prompt": "Which activist co-founded and presided over the National Woman Suffrage Association?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Susan B. Anthony",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Elizabeth Cady Stanton"
+        },
+        {
+          "id": "c",
+          "text": "Carrie Chapman Catt"
+        },
+        {
+          "id": "d",
+          "text": "Alice Paul"
+        }
+      ],
+      "explanation": "Correct answer: Susan B. Anthony."
+    },
+    {
+      "id": "whm-004",
+      "prompt": "Which disability and women’s rights activist was known for being the first deaf-blind person to write a book and earn a Bachelor’s Degree?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Helen Keller",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Anne Sullivan"
+        },
+        {
+          "id": "c",
+          "text": "Laura Bridgman"
+        },
+        {
+          "id": "d",
+          "text": "Dorothea Dix"
+        }
+      ],
+      "explanation": "Correct answer: Helen Keller."
+    },
+    {
+      "id": "whm-005",
+      "prompt": "Who wrote The Feminine Mystique and coined the term ‘the problem that has no name’?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Betty Friedan",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Gloria Steinem"
+        },
+        {
+          "id": "c",
+          "text": "bell hooks"
+        },
+        {
+          "id": "d",
+          "text": "Simone de Beauvoir"
+        }
+      ],
+      "explanation": "Correct answer: Betty Friedan."
+    },
+    {
+      "id": "whm-006",
+      "prompt": "Which singer won the Grammy Award for Album Of The Year most often?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Taylor Swift",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Adele"
+        },
+        {
+          "id": "c",
+          "text": "Beyoncé"
+        },
+        {
+          "id": "d",
+          "text": "Norah Jones"
+        }
+      ],
+      "explanation": "Correct answer: Taylor Swift."
+    },
+    {
+      "id": "whm-007",
+      "prompt": "Jane Austen’s most famous novels include Pride and Prejudice, Persuasion, and _____.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Emma",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Sense and Sensibility"
+        },
+        {
+          "id": "c",
+          "text": "Mansfield Park"
+        },
+        {
+          "id": "d",
+          "text": "Northanger Abbey"
+        }
+      ],
+      "explanation": "Correct answer: Emma."
+    },
+    {
+      "id": "whm-008",
+      "prompt": "Rosa Parks’ activism led to which key moment in the Civil Rights Movement?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Montgomery Bus Boycott",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Selma to Montgomery March"
+        },
+        {
+          "id": "c",
+          "text": "March on Washington"
+        },
+        {
+          "id": "d",
+          "text": "Little Rock Integration Crisis"
+        }
+      ],
+      "explanation": "Correct answer: Montgomery Bus Boycott."
+    },
+    {
+      "id": "whm-009",
+      "prompt": "Who was the first woman to receive EGOT status (winner of an Emmy, Grammy, Oscar, and Tony)?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Helen Hayes",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Audrey Hepburn"
+        },
+        {
+          "id": "c",
+          "text": "Whoopi Goldberg"
+        },
+        {
+          "id": "d",
+          "text": "Barbra Streisand"
+        }
+      ],
+      "explanation": "Correct answer: Helen Hayes."
+    },
+    {
+      "id": "whm-010",
+      "prompt": "Who is known for being the first African American prima ballerina?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Janet Collins",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Misty Copeland"
+        },
+        {
+          "id": "c",
+          "text": "Maria Tallchief"
+        },
+        {
+          "id": "d",
+          "text": "Raven Wilkinson"
+        }
+      ],
+      "explanation": "Correct answer: Janet Collins."
+    },
+    {
+      "id": "whm-011",
+      "prompt": "Which soldier fought in the American Revolutionary War disguised as a man?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Deborah Sampson",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Sybil Ludington"
+        },
+        {
+          "id": "c",
+          "text": "Molly Pitcher"
+        },
+        {
+          "id": "d",
+          "text": "Nancy Hart"
+        }
+      ],
+      "explanation": "Correct answer: Deborah Sampson."
+    },
+    {
+      "id": "whm-012",
+      "prompt": "Which of the following women was the first female US Secretary of State?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Madeleine Albright",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Condoleezza Rice"
+        },
+        {
+          "id": "c",
+          "text": "Hillary Clinton"
+        },
+        {
+          "id": "d",
+          "text": "Janet Reno"
+        }
+      ],
+      "explanation": "Correct answer: Madeleine Albright."
+    },
+    {
+      "id": "whm-013",
+      "prompt": "Who was the first woman to co-anchor a news show?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Barbara Walters",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Katie Couric"
+        },
+        {
+          "id": "c",
+          "text": "Diane Sawyer"
+        },
+        {
+          "id": "d",
+          "text": "Connie Chung"
+        }
+      ],
+      "explanation": "Correct answer: Barbara Walters."
+    },
+    {
+      "id": "whm-014",
+      "prompt": "What US state was Kamala Harris a senator for before becoming Vice President?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "California",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "New York"
+        },
+        {
+          "id": "c",
+          "text": "Massachusetts"
+        },
+        {
+          "id": "d",
+          "text": "Illinois"
+        }
+      ],
+      "explanation": "Correct answer: California."
+    },
+    {
+      "id": "whm-015",
+      "prompt": "Who wrote the classic gothic novel, Frankenstein?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Mary Shelley",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Charlotte Brontë"
+        },
+        {
+          "id": "c",
+          "text": "Bram Stoker"
+        },
+        {
+          "id": "d",
+          "text": "Ann Radcliffe"
+        }
+      ],
+      "explanation": "Correct answer: Mary Shelley."
+    },
+    {
+      "id": "whm-016",
+      "prompt": "Simone Biles is the most decorated athlete in which of the following sports?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Gymnastics",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Figure Skating"
+        },
+        {
+          "id": "c",
+          "text": "Track and Field"
+        },
+        {
+          "id": "d",
+          "text": "Diving"
+        }
+      ],
+      "explanation": "Correct answer: Gymnastics."
+    },
+    {
+      "id": "whm-017",
+      "prompt": "Malala Yousafzai is the world’s youngest Nobel Peace Price laureate for her work in which cause?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Education of women and children",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Climate change activism"
+        },
+        {
+          "id": "c",
+          "text": "Global health initiatives"
+        },
+        {
+          "id": "d",
+          "text": "Electoral reform"
+        }
+      ],
+      "explanation": "Correct answer: Education of women and children."
+    },
+    {
+      "id": "whm-018",
+      "prompt": "Dolores Huerta was a key labor leader and activist for which group of workers?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Farm workers",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Steel workers"
+        },
+        {
+          "id": "c",
+          "text": "Automobile workers"
+        },
+        {
+          "id": "d",
+          "text": "Textile workers"
+        }
+      ],
+      "explanation": "Correct answer: Farm workers."
+    },
+    {
+      "id": "whm-019",
+      "prompt": "Which abolitionist was known as ‘Moses’ in the Underground Railroad?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Harriet Tubman",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Sojourner Truth"
+        },
+        {
+          "id": "c",
+          "text": "Ida B. Wells"
+        },
+        {
+          "id": "d",
+          "text": "Harriet Beecher Stowe"
+        }
+      ],
+      "explanation": "Correct answer: Harriet Tubman."
+    },
+    {
+      "id": "whm-020",
+      "prompt": "Which Guatemalan activist is known for her work for ethnocultural reconciliation and Indigenous rights?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Rigoberta Menchú",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Berta Cáceres"
+        },
+        {
+          "id": "c",
+          "text": "Wangari Maathai"
+        },
+        {
+          "id": "d",
+          "text": "Aung San Suu Kyi"
+        }
+      ],
+      "explanation": "Correct answer: Rigoberta Menchú."
+    },
+    {
+      "id": "whm-021",
+      "prompt": "Which US First Lady is known for being the first to take on responsibilities beyond hosting and entertaining in the White House?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Eleanor Roosevelt",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Dolley Madison"
+        },
+        {
+          "id": "c",
+          "text": "Jacqueline Kennedy Onassis"
+        },
+        {
+          "id": "d",
+          "text": "Sarah Polk"
+        }
+      ],
+      "explanation": "Correct answer: Eleanor Roosevelt."
+    },
+    {
+      "id": "whm-022",
+      "prompt": "Who was the first openly transgender woman to appear on the cover of Time magazine?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Laverne Cox",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Janet Mock"
+        },
+        {
+          "id": "c",
+          "text": "Caitlyn Jenner"
+        },
+        {
+          "id": "d",
+          "text": "Andreja Pejić"
+        }
+      ],
+      "explanation": "Correct answer: Laverne Cox."
+    },
+    {
+      "id": "whm-023",
+      "prompt": "Who was the first Chinese-American movie star in Hollywood?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Anna May Wong",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Nancy Kwan"
+        },
+        {
+          "id": "c",
+          "text": "Miyoshi Umeki"
+        },
+        {
+          "id": "d",
+          "text": "Tsai Chin"
+        }
+      ],
+      "explanation": "Correct answer: Anna May Wong."
+    },
+    {
+      "id": "whm-024",
+      "prompt": "Who was the first African American woman to win the Nobel Prize for literature?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Toni Morrison",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Maya Angelou"
+        },
+        {
+          "id": "c",
+          "text": "Alice Walker"
+        },
+        {
+          "id": "d",
+          "text": "Gwendolyn Brooks"
+        }
+      ],
+      "explanation": "Correct answer: Toni Morrison."
+    },
+    {
+      "id": "whm-025",
+      "prompt": "Madam C.J Walker is known as the first self-made Black female millionaire. What products led to her success?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Beauty/Hair care products",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Household cleaning goods"
+        },
+        {
+          "id": "c",
+          "text": "Clothing retail"
+        },
+        {
+          "id": "d",
+          "text": "Publishing"
+        }
+      ],
+      "explanation": "Correct answer: Beauty/Hair care products."
+    },
+    {
+      "id": "whm-026",
+      "prompt": "Who was the first woman to be inducted into the Rock And Roll Hall Of Fame?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Aretha Franklin",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Tina Turner"
+        },
+        {
+          "id": "c",
+          "text": "Janis Joplin"
+        },
+        {
+          "id": "d",
+          "text": "Donna Summer"
+        }
+      ],
+      "explanation": "Correct answer: Aretha Franklin."
+    },
+    {
+      "id": "whm-027",
+      "prompt": "Eileen Gu is the first Chinese American to win an Olympic gold medal in which category?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Freestyle skiing",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Snowboard halfpipe"
+        },
+        {
+          "id": "c",
+          "text": "Speed skating"
+        },
+        {
+          "id": "d",
+          "text": "Alpine skiing"
+        }
+      ],
+      "explanation": "Correct answer: Freestyle skiing."
+    },
+    {
+      "id": "whm-028",
+      "prompt": "Which politician was the first Black woman to be elected to the United States Congress?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Shirley Chisholm",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Barbara Jordan"
+        },
+        {
+          "id": "c",
+          "text": "Carol Moseley Braun"
+        },
+        {
+          "id": "d",
+          "text": "Maxine Waters"
+        }
+      ],
+      "explanation": "Correct answer: Shirley Chisholm."
+    },
+    {
+      "id": "whm-029",
+      "prompt": "Who was the first female justice on the United States Supreme Court?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Sandra Day O’Connor",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Ruth Bader Ginsburg"
+        },
+        {
+          "id": "c",
+          "text": "Elena Kagan"
+        },
+        {
+          "id": "d",
+          "text": "Sonia Sotomayor"
+        }
+      ],
+      "explanation": "Correct answer: Sandra Day O’Connor."
+    },
+    {
+      "id": "whm-030",
+      "prompt": "Who is the first and only tennis player to achieve a Career Golden Slam in both singles and doubles?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Serena Williams",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Steffi Graf"
+        },
+        {
+          "id": "c",
+          "text": "Martina Navratilova"
+        },
+        {
+          "id": "d",
+          "text": "Venus Williams"
+        }
+      ],
+      "explanation": "Correct answer: Serena Williams."
+    },
+    {
+      "id": "whm-031",
+      "prompt": "Which scientist’s contribution led to the discovery of the structure of DNA?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Rosalind Franklin",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Francis Crick"
+        },
+        {
+          "id": "c",
+          "text": "Rosalyn Yalow"
+        },
+        {
+          "id": "d",
+          "text": "Barbara McClintock"
+        }
+      ],
+      "explanation": "Correct answer: Rosalind Franklin."
+    },
+    {
+      "id": "whm-032",
+      "prompt": "Jane Goodall was a primatologist best known for being an expert on which of the following?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Chimpanzees",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Gorillas"
+        },
+        {
+          "id": "c",
+          "text": "Orangutans"
+        },
+        {
+          "id": "d",
+          "text": "Bonobos"
+        }
+      ],
+      "explanation": "Correct answer: Chimpanzees."
+    },
+    {
+      "id": "whm-033",
+      "prompt": "Which mathematician was known as ‘the human computer’ and helped calculate trajectories for the first man in space?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Katherine Johnson",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Dorothy Vaughan"
+        },
+        {
+          "id": "c",
+          "text": "Mary Jackson"
+        },
+        {
+          "id": "d",
+          "text": "Grace Hopper"
+        }
+      ],
+      "explanation": "Correct answer: Katherine Johnson."
+    },
+    {
+      "id": "whm-034",
+      "prompt": "Which of the following pilots was the first female pilot to operate a transatlantic flight in 1932?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Amelia Earhart",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Bessie Coleman"
+        },
+        {
+          "id": "c",
+          "text": "Harriet Quimby"
+        },
+        {
+          "id": "d",
+          "text": "Jacqueline Cochran"
+        }
+      ],
+      "explanation": "Correct answer: Amelia Earhart."
+    },
+    {
+      "id": "whm-035",
+      "prompt": "Who is known as the founder of ‘modern nursing’ and helped further army medical services?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Florence Nightingale",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Clara Barton"
+        },
+        {
+          "id": "c",
+          "text": "Mary Seacole"
+        },
+        {
+          "id": "d",
+          "text": "Dorothea Dix"
+        }
+      ],
+      "explanation": "Correct answer: Florence Nightingale."
+    },
+    {
+      "id": "whm-036",
+      "prompt": "Who was the first Black woman to travel into space?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Mae C. Jemison",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Sally Ride"
+        },
+        {
+          "id": "c",
+          "text": "Ellen Ochoa"
+        },
+        {
+          "id": "d",
+          "text": "Sunita Williams"
+        }
+      ],
+      "explanation": "Correct answer: Mae C. Jemison."
+    },
+    {
+      "id": "whm-037",
+      "prompt": "Which of the following mathematicians is considered to be the first computer programmer?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Ada Lovelace",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Grace Hopper"
+        },
+        {
+          "id": "c",
+          "text": "Hedy Lamarr"
+        },
+        {
+          "id": "d",
+          "text": "Katherine Johnson"
+        }
+      ],
+      "explanation": "Correct answer: Ada Lovelace."
+    },
+    {
+      "id": "whm-038",
+      "prompt": "Who was the first African American and Native American woman to hold a pilot license?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Bessie Coleman",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Amelia Earhart"
+        },
+        {
+          "id": "c",
+          "text": "Willa Brown"
+        },
+        {
+          "id": "d",
+          "text": "Harriet Quimby"
+        }
+      ],
+      "explanation": "Correct answer: Bessie Coleman."
+    },
+    {
+      "id": "whm-039",
+      "prompt": "Which scientist was the first woman to receive a Nobel Prize and the first person to receive two Nobel Prizes?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Marie Curie",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Irène Joliot-Curie"
+        },
+        {
+          "id": "c",
+          "text": "Lise Meitner"
+        },
+        {
+          "id": "d",
+          "text": "Dorothy Hodgkin"
+        }
+      ],
+      "explanation": "Correct answer: Marie Curie."
+    },
+    {
+      "id": "whm-040",
+      "prompt": "Which astronomer and physicist discovered the composition of stars?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Cecilia Payne-Gaposchkin",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Henrietta Swan Leavitt"
+        },
+        {
+          "id": "c",
+          "text": "Annie Jump Cannon"
+        },
+        {
+          "id": "d",
+          "text": "Vera Rubin"
+        }
+      ],
+      "explanation": "Correct answer: Cecilia Payne-Gaposchkin."
+    }
+  ]
+}
